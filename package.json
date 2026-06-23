@@ -1,0 +1,20 @@
+{
+  "name": "park-systems-feedback-form",
+  "version": "1.0.0",
+  "description": "Publication Feedback Form for Park Systems Corp",
+  "main": "index.html",
+  "scripts": {
+    "dev": "lite-server"
+  },
+  "dependencies": {
+    "lite-server": "^2.6.1"
+  },
+  "keywords": [
+    "feedback",
+    "form",
+    "web3forms",
+    "park-systems"
+  ],
+  "author": "Park Systems",
+  "license": "ISC"
+}
